@@ -6,7 +6,11 @@
 <title>Robots &amp; Seasons | RoboHornets</title>
 <meta name="description" content="See the robots RoboHornets, FTC Team 21622, has built season by season.">
 <link rel="icon" href="assets/images/logo-primary.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
@@ -14,7 +18,7 @@
   <div class="container">
     <a href="index.html" class="brand">
       <img src="assets/images/logo-primary.png" alt="RoboHornets logo">
-      <span>RoboHornets<small>FTC Team 21622</small></span>
+      <span><span class="brand-name">Robo<em>Hornets</em></span><small>FTC Team 21622</small></span>
     </a>
     <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
     <nav class="main-nav">
@@ -31,43 +35,44 @@
   </div>
 </header>
 
-<section class="hero hero-small honeycomb-bg">
+<section class="page-hero circuit-bg">
+  <img class="hero-crest" src="assets/images/logo-primary.png" alt="" aria-hidden="true">
   <div class="container">
     <span class="eyebrow">Season Gallery</span>
-    <h1>Robots We've Built</h1>
+    <h1>Robots <span class="h-gold">We've Built</span></h1>
     <p class="lead">Every season brings a new game and a new machine. Here's a look at what the hive has built.</p>
   </div>
 </section>
 
-<section>
+<section class="section-light">
   <div class="container">
-    <div class="section-head">
+    <div class="section-head reveal">
       <span class="tag">Engineering Documentation</span>
       <h2>Our Engineering Design Process</h2>
       <p>Every robot follows the same disciplined process, logged in our engineering notebook from kickoff to competition.</p>
     </div>
     <div class="process-steps">
-      <div class="process-step">
+      <div class="process-step reveal">
         <div class="step-num">1</div>
         <h4>Identify</h4>
         <p>Break down the season's game manual into scorable tasks and constraints.</p>
       </div>
-      <div class="process-step">
+      <div class="process-step reveal d1">
         <div class="step-num">2</div>
         <h4>Design</h4>
         <p>Brainstorm and CAD multiple mechanism concepts before choosing a direction.</p>
       </div>
-      <div class="process-step">
+      <div class="process-step reveal d2">
         <div class="step-num">3</div>
         <h4>Build</h4>
         <p>Machine, wire, and assemble a working prototype in the shop.</p>
       </div>
-      <div class="process-step">
+      <div class="process-step reveal d3">
         <div class="step-num">4</div>
         <h4>Test</h4>
         <p>Run drive practice and log failures, cycle times, and reliability data.</p>
       </div>
-      <div class="process-step">
+      <div class="process-step reveal">
         <div class="step-num">5</div>
         <h4>Iterate</h4>
         <p>Refine the design using test data before locking in for competition.</p>
@@ -76,17 +81,17 @@
   </div>
 </section>
 
-<section class="alt-bg">
+<section class="section-light-2">
   <div class="container">
-    <div class="section-head">
+    <div class="section-head reveal">
       <span class="tag">Team 21622</span>
       <h2>Competitive Robot Seasons</h2>
       <p>One 18"x18"x18" robot per season, redesigned from scratch for that year's game.</p>
     </div>
     <!-- Team 21622 does not name its robots per season. Results come from
          ftc-events.firstinspires.org/team/21622. Do not invent specs. -->
-    <div class="grid grid-3">
-      <div class="robot-card">
+    <div class="robot-grid">
+      <div class="robot-card featured reveal">
         <div class="robot-photo" data-year="2026-27"><img src="assets/images/gallery/biobuzz-build-bench.jpg" alt="The RoboHornets' 2026-27 BIOBUZZ robot during build season, showing its intake and sorting mechanism"></div>
         <div class="info">
           <span class="season-tag">Current Season</span>
@@ -94,13 +99,14 @@
           <ul>
             <li>Team 21622's 5th competitive season</li>
             <li>Innovate Award sponsored by RTX — Pellston Qualifier</li>
-            <li>Competed at the Bullock Creek and Pellston Qualifiers (3-6-1 in qualification matches)</li>          </ul>
+            <li>Competed at the Bullock Creek and Pellston Qualifiers (3-6-1 in qualification matches)</li>
+          </ul>
         </div>
       </div>
-      <div class="robot-card">
+      <div class="robot-card featured reveal">
         <div class="robot-photo" data-year="2025-26"><img src="assets/images/gallery/decode-robot-1.jpg" alt="The RoboHornets' 2025-26 DECODE competition robot"></div>
         <div class="info">
-          <span class="season-tag">Completed Season</span>
+          <span class="season-tag done">Completed Season</span>
           <h3>DECODE</h3>
           <ul>
             <li>Innovate Award, Sustain Award (2nd Place)</li>
@@ -108,10 +114,10 @@
           </ul>
         </div>
       </div>
-      <div class="robot-card">
-        <div class="robot-photo" data-year="2024-25"><img src="assets/images/game-intothedeep.webp" alt="INTO THE DEEP game logo"></div>
+      <div class="robot-card reveal">
+        <div class="robot-photo game-art" data-year="2024-25"><img src="assets/images/game-intothedeep.webp" alt="INTO THE DEEP game logo"><span class="art-note">Season game artwork</span></div>
         <div class="info">
-          <span class="season-tag">Completed Season</span>
+          <span class="season-tag done">Completed Season</span>
           <h3>INTO THE DEEP</h3>
           <ul>
             <li>Judges' Choice Award</li>
@@ -119,20 +125,20 @@
           </ul>
         </div>
       </div>
-      <div class="robot-card">
-        <div class="robot-photo" data-year="2023-24"><img src="assets/images/game-centerstage.png" alt="CENTERSTAGE game logo"></div>
+      <div class="robot-card reveal d1">
+        <div class="robot-photo game-art" data-year="2023-24"><img src="assets/images/game-centerstage.png" alt="CENTERSTAGE game logo"><span class="art-note">Season game artwork</span></div>
         <div class="info">
-          <span class="season-tag">Completed Season</span>
+          <span class="season-tag done">Completed Season</span>
           <h3>CENTERSTAGE</h3>
           <ul>
             <li>Competed at the MI Midland FTC Qualifier — no award</li>
           </ul>
         </div>
       </div>
-      <div class="robot-card">
-        <div class="robot-photo" data-year="2022-23"><img src="assets/images/game-powerplay.jpg" alt="POWERPLAY game logo"></div>
+      <div class="robot-card reveal">
+        <div class="robot-photo game-art" data-year="2022-23"><img src="assets/images/game-powerplay.jpg" alt="POWERPLAY game logo"><span class="art-note">Season game artwork</span></div>
         <div class="info">
-          <span class="season-tag">Rookie Season</span>
+          <span class="season-tag done">Rookie Season</span>
           <h3>POWERPLAY</h3>
           <ul>
             <li>Team 21622's debut season at the MI Big Rapids FTC Qualifier</li>
@@ -143,30 +149,30 @@
   </div>
 </section>
 
-<section>
+<section class="section-light">
   <div class="container">
-    <div class="section-head">
+    <div class="section-head reveal">
       <span class="tag">Photo Gallery</span>
       <h2>Inside the Build</h2>
       <p>Shots from the shop. This season's BIOBUZZ robot mid-build, plus last season's DECODE robot.</p>
     </div>
     <div class="photo-gallery">
-      <figure><img src="assets/images/gallery/biobuzz-build-bench.jpg" alt="BIOBUZZ robot on the shop workbench mid-build" loading="lazy"><figcaption>BIOBUZZ &middot; on the bench</figcaption></figure>
-      <figure><img src="assets/images/gallery/biobuzz-intake-sorter-top.jpg" alt="Top view of the BIOBUZZ robot's rubber-band intake roller and sorter ramp" loading="lazy"><figcaption>BIOBUZZ &middot; intake and sorter, top view</figcaption></figure>
-      <figure><img src="assets/images/gallery/biobuzz-intake-roller.jpg" alt="Front view of the rubber-band intake roller between blue side plates" loading="lazy"><figcaption>BIOBUZZ &middot; rubber-band intake roller</figcaption></figure>
-      <figure><img src="assets/images/gallery/biobuzz-sorter-ramp.jpg" alt="3D-printed sorter ramp behind the intake roller" loading="lazy"><figcaption>BIOBUZZ &middot; 3D-printed sorter ramp</figcaption></figure>
-      <figure><img src="assets/images/gallery/biobuzz-feed-spinners.jpg" alt="Feed spinners on a shaft above the sorter, with flywheel wheels behind" loading="lazy"><figcaption>BIOBUZZ &middot; feed spinners and flywheels</figcaption></figure>
-      <figure><img src="assets/images/gallery/biobuzz-electronics-side.jpg" alt="Side view of the robot's motors, wiring, and battery mount" loading="lazy"><figcaption>BIOBUZZ &middot; electronics side</figcaption></figure>
-      <figure><img src="assets/images/gallery/decode-robot-1.jpg" alt="Last season's DECODE robot with mecanum wheels on a table" loading="lazy"><figcaption>DECODE &middot; 2025&ndash;26 robot</figcaption></figure>
-      <figure><img src="assets/images/gallery/decode-robot-2.jpg" alt="Side view of the DECODE robot holding a game ball" loading="lazy"><figcaption>DECODE &middot; 2025&ndash;26 robot, side view</figcaption></figure>
+      <figure class="reveal"><img src="assets/images/gallery/biobuzz-build-bench.jpg" alt="BIOBUZZ robot on the shop workbench mid-build" loading="lazy"><figcaption>BIOBUZZ &middot; on the bench</figcaption></figure>
+      <figure class="reveal d1"><img src="assets/images/gallery/biobuzz-intake-sorter-top.jpg" alt="Top view of the BIOBUZZ robot's rubber-band intake roller and sorter ramp" loading="lazy"><figcaption>BIOBUZZ &middot; intake and sorter, top view</figcaption></figure>
+      <figure class="reveal d2"><img src="assets/images/gallery/biobuzz-intake-roller.jpg" alt="Front view of the rubber-band intake roller between blue side plates" loading="lazy"><figcaption>BIOBUZZ &middot; rubber-band intake roller</figcaption></figure>
+      <figure class="reveal d3"><img src="assets/images/gallery/biobuzz-sorter-ramp.jpg" alt="3D-printed sorter ramp behind the intake roller" loading="lazy"><figcaption>BIOBUZZ &middot; 3D-printed sorter ramp</figcaption></figure>
+      <figure class="reveal"><img src="assets/images/gallery/biobuzz-feed-spinners.jpg" alt="Feed spinners on a shaft above the sorter, with flywheel wheels behind" loading="lazy"><figcaption>BIOBUZZ &middot; feed spinners and flywheels</figcaption></figure>
+      <figure class="reveal d1"><img src="assets/images/gallery/biobuzz-electronics-side.jpg" alt="Side view of the robot's motors, wiring, and battery mount" loading="lazy"><figcaption>BIOBUZZ &middot; electronics side</figcaption></figure>
+      <figure class="reveal d2"><img src="assets/images/gallery/decode-robot-1.jpg" alt="Last season's DECODE robot with mecanum wheels on a table" loading="lazy"><figcaption>DECODE &middot; 2025&ndash;26 robot</figcaption></figure>
+      <figure class="reveal d3"><img src="assets/images/gallery/decode-robot-2.jpg" alt="Side view of the DECODE robot holding a game ball" loading="lazy"><figcaption>DECODE &middot; 2025&ndash;26 robot, side view</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section class="honeycomb-bg" style="color:#fff; text-align:center;">
-  <div class="container">
-    <h2 style="color:#fff; font-size:2rem; margin-bottom:14px;">Come Watch Us Compete</h2>
-    <p style="color:#dbe6ff; max-width:600px; margin:0 auto 26px;">Follow along this season or catch us live at an upcoming event.</p>
+<section class="cta-band honeycomb-bg">
+  <div class="container reveal">
+    <h2>Come Watch Us Compete</h2>
+    <p>Follow along this season or catch us live at an upcoming event.</p>
     <a href="contact.html" class="btn btn-gold">Get Event Updates</a>
   </div>
 </section>

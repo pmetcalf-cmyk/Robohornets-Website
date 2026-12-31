@@ -6,7 +6,11 @@
 <title>Contact | RoboHornets</title>
 <meta name="description" content="Get in touch with RoboHornets, FTC Team 21622. Join the team, sponsor us, or ask a question.">
 <link rel="icon" href="assets/images/logo-primary.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
@@ -14,7 +18,7 @@
   <div class="container">
     <a href="index.html" class="brand">
       <img src="assets/images/logo-primary.png" alt="RoboHornets logo">
-      <span>RoboHornets<small>FTC Team 21622</small></span>
+      <span><span class="brand-name">Robo<em>Hornets</em></span><small>FTC Team 21622</small></span>
     </a>
     <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
     <nav class="main-nav">
@@ -31,18 +35,19 @@
   </div>
 </header>
 
-<section class="hero hero-small honeycomb-bg">
+<section class="page-hero circuit-bg">
+  <img class="hero-crest" src="assets/images/logo-primary.png" alt="" aria-hidden="true">
   <div class="container">
     <span class="eyebrow">Contact</span>
-    <h1>Get in Touch with the Hive</h1>
+    <h1>Get in Touch <span class="h-gold">with the Hive</span></h1>
     <p class="lead">Questions about joining, sponsoring, or booking us for an outreach event? Send us a message.</p>
   </div>
 </section>
 
-<section>
+<section class="section-light">
   <div class="container">
     <div class="contact-wrap">
-      <div class="contact-info">
+      <div class="contact-info reveal">
         <div class="item">
           <div class="ico">@</div>
           <div>
@@ -77,7 +82,7 @@
         </div>
       </div>
 
-      <form class="contact-form">
+      <form class="contact-form reveal d1">
         <label for="name">Name</label>
         <input type="text" id="name" name="name" required>
 

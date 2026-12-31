@@ -6,7 +6,11 @@
 <title>RoboHornets | FTC Team 21622</title>
 <meta name="description" content="RoboHornets, FTC Team 21622 — building robots, engineers, and community impact at Harrison Middle School.">
 <link rel="icon" href="assets/images/logo-primary.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
@@ -14,7 +18,7 @@
   <div class="container">
     <a href="index.html" class="brand">
       <img src="assets/images/logo-primary.png" alt="RoboHornets logo">
-      <span>RoboHornets<small>FTC Team 21622</small></span>
+      <span><span class="brand-name">Robo<em>Hornets</em></span><small>FTC Team 21622</small></span>
     </a>
     <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
     <nav class="main-nav">
@@ -31,60 +35,73 @@
   </div>
 </header>
 
-<section class="hero honeycomb-bg">
+<section class="hero-home circuit-bg">
   <div class="container">
-    <span class="eyebrow">FIRST Tech Challenge &middot; Team 21622</span>
-    <h1>We Are the RoboHornets</h1>
-    <p class="lead">FTC Team 21622, proudly representing Harrison Middle School. We design, build, and program a competition robot each season — and grow into engineers, coders, and leaders along the way.</p>
-    <div class="btn-row">
-      <a href="contact.html" class="btn btn-gold">Join the Team</a>
-      <a href="sponsors.html" class="btn btn-outline">Become a Sponsor</a>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">FIRST Tech Challenge &middot; Team 21622</span>
+        <h1><span class="h-line">We Are the</span><span class="h-line h-gold">RoboHornets</span></h1>
+        <p class="lead">FTC Team 21622, proudly representing Harrison Middle School. We design, build, and program a competition robot each season — and grow into engineers, coders, and leaders along the way.</p>
+        <div class="btn-row">
+          <a href="contact.html" class="btn btn-gold">Join the Team</a>
+          <a href="sponsors.html" class="btn btn-outline">Become a Sponsor</a>
+        </div>
+      </div>
+      <div class="mascot-stage">
+        <div class="mascot-shard back" aria-hidden="true"></div>
+        <div class="mascot-shard mid" aria-hidden="true"></div>
+        <div class="mascot-panel">
+          <img src="assets/images/mascot-school-colors.png" alt="RoboHornets mascot — a gold robotic hornet with a game-controller face, gripping a wrench and bursting through armor plates">
+        </div>
+        <p class="mascot-caption">FTC Team 21622 &middot; Harrison Middle School</p>
+      </div>
     </div>
   </div>
+  <svg class="shard-divider" viewBox="0 0 1440 44" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,44 110,16 250,34 410,6 590,30 750,10 910,36 1070,8 1230,28 1350,12 1440,24 1440,44" fill="#040c24"/></svg>
 </section>
 
-<div class="stats-bar">
+<div class="stats-band">
   <div class="container">
-    <div class="grid grid-4">
-      <div>
-        <div class="stat-num">21622</div>
+    <div class="stats-grid">
+      <div class="reveal">
+        <div class="stat-num" data-count="21622">21622</div>
         <div class="stat-label">FTC Team Number</div>
       </div>
-      <div>
-        <div class="stat-num">5th</div>
+      <div class="reveal d1">
+        <div class="stat-num sky">5th</div>
         <div class="stat-label">Season Competing</div>
       </div>
-      <div>
+      <div class="reveal d2">
         <div class="stat-num">6&ndash;8</div>
         <div class="stat-label">Grades Served</div>
       </div>
-      <div>
-        <div class="stat-num">100%</div>
+      <div class="reveal d3">
+        <div class="stat-num sky" data-count="100" data-suffix="%">100%</div>
         <div class="stat-label">Student-Built</div>
       </div>
     </div>
   </div>
 </div>
 
-<section>
+<section class="section-light">
   <div class="container">
-    <div class="section-head">
+    <div class="section-head reveal">
       <span class="tag">Team 21622</span>
       <h2>One Robot, One Hive</h2>
       <p>Every RoboHornet works toward the same 18"x18"x18" competition robot — split across the sub-teams that make it happen.</p>
     </div>
     <div class="grid grid-3">
-      <div class="card">
+      <div class="card reveal">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></div>
         <h3>Build Crew</h3>
         <p>CAD, 3D printing, and assembly of the competition robot.</p>
       </div>
-      <div class="card">
+      <div class="card reveal d1">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></div>
         <h3>Code Crew</h3>
         <p>Driver-control code, autonomous routines, and sensor tuning.</p>
       </div>
-      <div class="card">
+      <div class="card reveal d2">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></div>
         <h3>Brand Crew</h3>
         <p>Engineering portfolio, media, merch, and scouting. Drivers are picked from across all three crews.</p>
@@ -93,25 +110,25 @@
   </div>
 </section>
 
-<section class="alt-bg">
+<section class="section-light-2">
   <div class="container">
-    <div class="section-head">
+    <div class="section-head reveal">
       <span class="tag">Why RoboHornets</span>
       <h2>Built on Curiosity, Steel, and Teamwork</h2>
       <p>We're more than a robot — we're a community that teaches design, code, teamwork, and grit.</p>
     </div>
     <div class="grid grid-3">
-      <div class="card">
+      <div class="card reveal">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></div>
         <h3>Design &amp; Build</h3>
         <p>Students CAD, machine, and wire every robot from scratch, learning real engineering workflows along the way.</p>
       </div>
-      <div class="card">
+      <div class="card reveal d1">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></div>
         <h3>Code &amp; Strategy</h3>
         <p>From autonomous routines to match strategy, our programmers and drive teams turn plans into points.</p>
       </div>
-      <div class="card">
+      <div class="card reveal d2">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></div>
         <h3>Community &amp; Growth</h3>
         <p>We mentor younger teams, fundraise locally, and grow future engineers, coders, and leaders.</p>
@@ -120,9 +137,9 @@
   </div>
 </section>
 
-<section class="alt-bg">
+<section class="section-light">
   <div class="container">
-    <div class="judges-box">
+    <div class="judges-box reveal">
       <div class="judges-head">
         <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 12.5-8 8a2.119 2.119 0 1 1-3-3l8-8"></path><path d="m16 16 6-6"></path><path d="m8 8 6-6"></path><path d="m9 7 8 8"></path><path d="m21 11-8-8"></path></svg></div>
         <div>
@@ -130,7 +147,7 @@
         </div>
       </div>
       <p class="lede">Preparing for a RoboHornets interview? Our Impact statement and team story are on our Impact page.</p>
-      <div class="judges-links judges-links-2">
+      <div class="judges-links">
         <a class="judges-link" href="impact.html">
           <div class="doc-ico">➜</div>
           <div>
@@ -150,10 +167,10 @@
   </div>
 </section>
 
-<section class="honeycomb-bg" style="color:#fff; text-align:center;">
-  <div class="container">
-    <h2 style="color:#fff; font-size:2rem; margin-bottom:14px;">Want to Join the Hive?</h2>
-    <p style="color:#dbe6ff; max-width:600px; margin:0 auto 26px;">New members, mentors, and sponsors are always welcome. Reach out and find your place on the team.</p>
+<section class="cta-band honeycomb-bg">
+  <div class="container reveal">
+    <h2>Want to Join the Hive?</h2>
+    <p>New members, mentors, and sponsors are always welcome. Reach out and find your place on the team.</p>
     <div class="btn-row">
       <a href="contact.html" class="btn btn-gold">Get in Touch</a>
       <a href="about.html" class="btn btn-outline">Learn Our Story</a>
